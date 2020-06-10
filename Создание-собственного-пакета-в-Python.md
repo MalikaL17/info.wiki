@@ -66,8 +66,12 @@ setup(
 
 Результат выполнения на картинке ниже.
 
+![](https://github.com/MalikaL17/usefull_tips/blob/master/images/my_package/%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%B0%D0%BA%D0%B5%D1%82%D0%B0.PNG)
+
 Так как в `install_requires` мы указали **numpy** версии 1.16.2, произошла его установка (до этого была установлена версия 1.16.3, которая была удалена).
 В папке `site-packages` можно увидеть папки установленного пакета.
+
+![](https://github.com/MalikaL17/usefull_tips/blob/master/images/my_package/site-packages.PNG)
 
 Пакет установлен, его можно импортировать и использовать в коде.
 
@@ -79,7 +83,11 @@ setup(
 
 В папке пакета появятся еще некоторые папки
 
+![](https://github.com/MalikaL17/usefull_tips/blob/master/images/my_package/%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5%20whl.PNG)
+
 Сам whl-файл находится в папке **dist**
+
+![](https://github.com/MalikaL17/usefull_tips/blob/master/images/my_package/%D1%84%D0%B0%D0%B9%D0%BB-whl.PNG)
 
 Теперь при установке пакета командой pip можно ссылаться просто на полученный файл **my_package-1.0-py3-none-any.wh**l.
 
